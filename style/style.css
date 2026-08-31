@@ -1,16 +1,16 @@
 :root {
-    --background-color: #1F2937; /* used for the quote color, header background and footer background colors*/
+    --background-color: #1f3724; /* used for the quote color, header background and footer background colors*/
     --logo-size: 24px;
     --hero-section-big-text-size: 48px;
     --hero-section-big-text-color: #F9FAF8; /* also used for the logo */
     --hero-section-big-text-weight: 900;
     --hero-section-small-text-size: 18px;
     --hero-section-small-text-color: #E5E7EB;
-    --secondary-color: #3882f6; /* for the hero button and call to action background */
+    --secondary-color: #18613f; /* for the hero button and call to action background */
     --info-heading-size: 36px;
     --info-heading-color: #1F2837;
     --info-heading-weight: 900;
-    --quote-background-color: #E5E7Eb;
+    --quote-background-color: #414083;
     --quote-font-size: 36px;
     --quote-weight: 300;
     --quote-font-style: italic;
@@ -20,12 +20,16 @@ body {
     padding: 0;
     margin: 0;
 }
+a {
+    text-decoration: none;
+    color: inherit;
+}
 header {
     background-color: var(--background-color);
     color: var(--hero-section-big-text-color);
     display: flex;
     flex-direction: column;
-    padding: 0 200px;
+    padding: 0 100px;
 
     & nav {
         display: flex;
@@ -49,7 +53,7 @@ nav>.left-side {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    margin: 100px 0px;
+    margin: 80px 0px;
     & .left-side {
         width: 400px;
 
@@ -58,17 +62,27 @@ nav>.left-side {
             font-size: var(--hero-section-big-text-size);
         }
 
+        & p {
+            font-size: var(--hero-section-small-text-size);
+        }
         & button {
         color: var(--hero-section-small-text-color);
         background-color: var(--secondary-color);
+        font-size: var(--hero-section-small-text-size);
         border: none;
         padding: 8px;
         border-radius: 8px;
-        width: 100px
+        margin-left: 20px;
+        width: 130px
+        }
+    }
+    & .right-side {
+        img {
+        width: 350px;
+        background-size: cover;
         }
     }
 }
-
 main {
     display: flex;
     flex-direction: column;
@@ -82,22 +96,26 @@ main {
         display: flex;
         align-items: center;
         gap: 40px;
-        padding: 0 250px;
         margin-bottom: 100px;
     }
 }
 .box {
-    width: 160px;
-    height: 220px;
+    width: 200px;
+    height: 300px;
     display: flex;
     flex-direction: column;
     align-items: stretch;
     text-align: center;
-    & div {
+    & .placeholder {
         border: 2px solid var(--secondary-color);
         flex: 1;
         border-radius: 15px;
         margin-bottom: 5px;
+        overflow: hidden;
+        & img {
+            width: 100%;
+            background-size: cover;
+        }
     }
     & p {
         margin: 0;
@@ -106,19 +124,22 @@ main {
 }
 
 .quote {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-end;
-    padding: 80px 250px;
+    width: 100%;
+    padding: 100px 0px;
     background-color: var(--quote-background-color);
+    color: rgb(224, 224, 224);
     & .paragraph {
         font-size: var(--quote-font-size);
         font-weight: var(--quote-weight);
         font-style: var(--quote-font-style);
+        text-align: center;
+        padding: 30px;
     }
     & .yours {
         font-size: 18px;
         font-weight: 700;
+        text-align: right;
+        padding-right: 300px;
     }
 }
 
@@ -127,7 +148,7 @@ main {
     justify-content: space-around;
     align-items: center;
     gap: 300px;
-    margin: 65px;
+    margin: 65px 0px;
     padding: 30px 90px;
     background-color: var(--secondary-color);
     color: var(--hero-section-big-text-color);
@@ -158,4 +179,11 @@ footer {
     color: var(--hero-section-small-text-color);
     text-align: center;
     padding: 30px;
+}
+
+.single-page {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    background-color: var(--info-heading-color);
 }
