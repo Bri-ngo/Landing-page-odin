@@ -1,0 +1,160 @@
+:root {
+    --background-color: #1F2937; /* used for the quote color, header background and footer background colors*/
+    --logo-size: 24px;
+    --hero-section-big-text-size: 48px;
+    --hero-section-big-text-color: #F9FAF8; /* also used for the logo */
+    --hero-section-big-text-weight: 900;
+    --hero-section-small-text-size: 18px;
+    --hero-section-small-text-color: #E5E7EB;
+    --secondary-color: #3882f6; /* for the hero button and call to action background */
+    --info-heading-size: 36px;
+    --info-heading-color: #1F2837;
+    --info-heading-weight: 900;
+    --quote-background-color: #E5E7Eb;
+    --quote-font-size: 36px;
+    --quote-weight: 300;
+    --quote-font-style: italic;
+}
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    padding: 0;
+    margin: 0;
+}
+header {
+    background-color: var(--background-color);
+    color: var(--hero-section-big-text-color);
+    display: flex;
+    flex-direction: column;
+    padding: 0 200px;
+
+    & nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 10px;
+          }
+}
+nav>.right-side {
+    display: flex;
+    gap: 20px;
+    font-size: var(--hero-section-small-text-size);
+    color: var(--hero-section-small-text-color);
+}
+nav>.left-side {
+    font-size: var(--logo-size);
+    font-weight: var(--hero-section-big-text-weight);
+}
+
+.hero-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 50px;
+    & .left-side {
+        width: 400px;
+
+        & h1 {
+            width: 350px;
+            font-size: var(--hero-section-big-text-size);
+        }
+
+        & button {
+        color: var(--hero-section-small-text-color);
+        background-color: var(--secondary-color);
+        border: none;
+        padding: 8px;
+        border-radius: 8px;
+        width: 100px
+        }
+    }
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    & h3 {
+        font-size: var(--info-heading-size);
+        color: var(--info-heading-color);
+        font-weight: var(--info-heading-weight);
+    }
+    & .box-list {
+        display: flex;
+        align-items: center;
+        gap: 40px;
+        padding: 0 250px;
+        margin-bottom: 100px;
+    }
+}
+.box {
+    width: 160px;
+    height: 220px;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    text-align: center;
+    & div {
+        border: 2px solid var(--secondary-color);
+        flex: 1;
+        border-radius: 15px;
+    }
+    & p {
+        margin: 0;
+        color: var(--info-heading-color);
+    }
+}
+
+.quote {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    padding: 80px 250px;
+    background-color: var(--quote-background-color);
+    & .paragraph {
+        font-size: var(--quote-font-size);
+        font-weight: var(--quote-weight);
+        font-style: var(--quote-font-style);
+    }
+    & .yours {
+        font-size: 18px;
+        font-weight: 700;
+    }
+}
+
+.heads-up {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 300px;
+    margin: 80px;
+    padding: 20px 100px;
+    background-color: var(--secondary-color);
+    color: var(--hero-section-big-text-color);
+    border-radius: 10px;
+    & .left-side>h4 {
+        font-size: 20px;
+    }
+}
+.heads-up>.left-side>h4, .heads-up>.left-side>p {
+    margin: 0;
+}
+.heads-up>.left-side {
+    margin: 10px 0;
+}
+.right-side>button {
+    width: 120px;
+    height: 35px;
+    border: 2px solid var(--hero-section-big-text-color);
+    background-color: var(--secondary-color);
+    color: var(--hero-section-big-text-color);
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+footer {
+    background-color: var(--background-color);
+    color: var(--hero-section-small-text-color);
+    text-align: center;
+    padding: 30px;
+}
